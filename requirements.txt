@@ -1,6 +1,8 @@
-streamlit
-numpy
-Pillow
-pandas
-geopy
-tensorflow==2.6.0
+
+tensorflow==2.18.0
+tensorflow-hub==0.16.1
+tf-keras==2.18.0
+numpy==1.26.4
+streamlit>=1.40.0
+Pillow>=10.0.0
+requests>=2.31.0
