@@ -1,47 +1,39 @@
-# Landmark Recognition Web-App using Streamlit
+# 🏛️ Landmark Recognition System
 
-[![forthebadge made-with-python](http://ForTheBadge.com/images/badges/made-with-python.svg)](https://www.python.org/)                 
-[![Python 3.6](https://img.shields.io/badge/python-3.6-blue.svg)](https://www.python.org/downloads/release/python-360/)   
+### AI-Based Asian Landmark Recognition Using Python, TensorFlow Hub and Streamlit
 
-## [Watch Tutorial for this project](https://youtu.be/Jq9iVoir55g)
-<img src="https://github.com/Spidy20/LandMark_Detection/blob/master/yt_thumb.jpg">
+## 1. Project Overview
 
-## Source
-- Trained model [`landmarks_classifier_asia_V1/1`](https://tfhub.dev/google/on_device_vision/classifier/landmarks_classifier_asia_V1/1) is taken from the Tensorflow-Hub
-- There are total `98961` classes supported, in which Asia's most of the famous Landmark is covered.
-- This model was trained on [`Google Landmarks Dataset V2`](https://ai.googleblog.com/2019/05/announcing-google-landmarks-v2-improved.html). 
+The **Landmark Recognition System** is an AI-based image classification application that identifies Asian landmarks from uploaded photographs.
 
-## Features
-- Simple repsonsive UI.
-- It will give you the full address of Landmark
-- It will provide you the `Latitude` & `Longitude` of predicted landmark.
-- It will plot the predicted landmark on the Map.
+The application uses Google's pretrained Asia Landmark Classification model hosted on TensorFlow Hub. Users can upload an image, preview it, and obtain the predicted landmark name along with the top five model predictions.
 
-## Usage
+This project uses a pretrained model. It does not require training a new neural network or preparing a custom landmark dataset.
 
-- Clone my repository.
-- Open CMD in working directory.
-- Run following command.
+## 2. Project Objectives
 
-  ```
-  pip install -r requirements.txt
-  ```
-- `LM_Detection.py` is the main Python file of Streamlit Web-Application. 
-- To run app, write following command in CMD. or use any IDE.
+- Identify Asian landmarks from uploaded images.
+- Use a pretrained deep learning model for image classification.
+- Process and resize images automatically.
+- Display the predicted landmark name and class ID.
+- Show the top five model predictions.
+- Provide an interactive interface using Streamlit.
 
-  ```
-  streamlit run LM_Detection.py
-  ```
+## 3. Technologies Used
 
-- For more explanation of this project see the tutorial on Machine Learning Hub YouTube channel.
+| Technology | Purpose |
+|---|---|
+| Python 3.12 | Main programming language |
+| TensorFlow 2.18 | Deep learning framework |
+| TensorFlow Hub 0.16.1 | Loading the pretrained landmark model |
+| TF-Keras 2.18 | Model compatibility |
+| NumPy | Image array processing |
+| Pillow | Image loading, resizing and conversion |
+| Streamlit | Web application interface |
+| Requests | Downloading the official label map |
 
-## Screenshots
+## 4. Features
 
-<img src="https://github.com/Spidy20/LandMark_Detection/blob/master/s1.PNG">
-<img src="https://github.com/Spidy20/LandMark_Detection/blob/master/s2.PNG">
-
-
-## Just follow☝️ me and Star⭐ my repository 
-
-# [Buy me a Coffee☕](https://www.buymeacoffee.com/spidy20)
-## [Donate me on PayPal(It will inspire me to do more projects)](https://www.paypal.me/spidy1820)
+### Image Upload
+- Upload JPG, JPEG, PNG and WEBP images.
+- Preview the selected
